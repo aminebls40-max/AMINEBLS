@@ -45,16 +45,16 @@
       ]
     },
 	{
-      "id": "movix",
-      "name": "movix.",
-      "description": "Akwam (akwam.ss) — Massive Arabic, foreign, Turkish, Asian, and anime library with direct headerless 480p/720p/1080p BluRay & WEB-DL MP4 playback.",
+      "id": "movy",
+      "name": "movy.",
+      "description": "movy.",
       "version": "1.1.0",
       "author": "Aminebls",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://raw.githubusercontent.com/aminebls40-max/AMINEBLS/refs/heads/main/providers/movix.js",
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/AMINEBLS/refs/heads/main/providers/movy.js",
       "enabled": true,
       "formats": [
         "mp4",
