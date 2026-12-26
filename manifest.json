@@ -1,5 +1,5 @@
 {
-  "name": "AMINEBLS m",
+  "name": "AMINEBLS",
   "version": "1.0.0",
   "scrapers": [
     {
@@ -20,13 +20,13 @@
       ],
       "logo": "https://www.google.com/s2/favicons?domain=cima-cloud.com&sz=256",
       "contentLanguage": [
-        "ar"
+        "en"
       ]
     },
 	{
       "id": "moviesdrive",
       "name": "moviesdrive.",
-      "description": "full Arabic catalog: movies, series & anime, HLS/MP4 via the app's own API with token attestation (~5-10s)",
+      "description": "moviesdrive",
       "version": "1.0.0",
       "author": "Aminebls",
       "supportedTypes": [
@@ -41,29 +41,7 @@
       ],
       "logo": "https://www.google.com/s2/favicons?domain=cima-cloud.com&sz=256",
       "contentLanguage": [
-        "ar"
-      ]
-    },
-	{
-      "id": "movy",
-      "name": "movy.",
-      "description": "movy.",
-      "version": "1.1.0",
-      "author": "Aminebls",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/aminebls40-max/AMINEBLS/refs/heads/main/providers/movy.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "en",
-        "ar"
+        "en"
 		],
       "hasSettings": true
     }
