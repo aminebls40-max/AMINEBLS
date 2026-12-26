@@ -12,7 +12,7 @@
         "movie",
         "tv"
       ],
-      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/111477.js",
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/AMINEBLS/refs/heads/main/providers/111477.js",
       "enabled": true,
       "formats": [
         "mp4",
@@ -33,7 +33,7 @@
         "movie",
         "tv"
       ],
-      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/moviesdrive.js",
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/AMINEBLS/refs/heads/main/providers/moviesdrive.js",
       "enabled": true,
       "formats": [
         "mp4",
@@ -54,7 +54,7 @@
         "movie",
         "tv"
       ],
-      "filename": "https://raw.githubusercontent.com/aminebls40-max/minos/refs/heads/main/providers/movix.js",
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/AMINEBLS/refs/heads/main/providers/movix.js",
       "enabled": true,
       "formats": [
         "mp4",
