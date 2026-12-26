@@ -24,6 +24,69 @@
       ]
     },
 	{
+      "id": "67movies",
+      "name": "67movies",
+      "description": "full Arabic catalog: movies, series & anime, HLS/MP4 via the app's own API with token attestation (~5-10s)",
+      "version": "1.0.0",
+      "author": "Aminebls",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/AMINEBLS/refs/heads/main/providers/67movies.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=cima-cloud.com&sz=256",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+	{
+      "id": "moviesbazar",
+      "name": "moviesbazar",
+      "description": "full Arabic catalog: movies, series & anime, HLS/MP4 via the app's own API with token attestation (~5-10s)",
+      "version": "1.0.0",
+      "author": "Aminebls",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/AMINEBLS/refs/heads/main/providers/moviesbazar.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=cima-cloud.com&sz=256",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+	{
+      "id": "webflix",
+      "name": "webflix",
+      "description": "full Arabic catalog: movies, series & anime, HLS/MP4 via the app's own API with token attestation (~5-10s)",
+      "version": "1.0.0",
+      "author": "Aminebls",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/aminebls40-max/AMINEBLS/refs/heads/main/providers/webflix.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=cima-cloud.com&sz=256",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+	{
       "id": "moviesdrive",
       "name": "moviesdrive.",
       "description": "moviesdrive",
